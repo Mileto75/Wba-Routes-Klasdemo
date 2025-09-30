@@ -27,7 +27,7 @@ app.MapControllerRoute(
     defaults: new {Controller = "Search", action = "ByName" }
     );
 app.MapControllerRoute(
-    name: "SearchProductByCategory",
+    name: "SearchProductByCategoryAndPrice",
     pattern: "SearchByCatPrice/{id:int}/{price:decimal}",
     defaults: new { Controller = "Products", Action = "SearchByCategoryAndPrice" }
     );
